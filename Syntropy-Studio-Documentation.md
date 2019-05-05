@@ -10,6 +10,11 @@ Syntropy Studio is a platform for developing small JavaScript programs quickly a
 - Work on multiple programs and quickly switch between them (great for experiments)
 - Share your code blocks with other users, and easily pull-in blocks from the web to rapidly build your program
 
+## Orientation video
+This quick video demonstrates the key concepts you'll need to understand to dive in to Syntropy Studio.
+
+[![Syntropy Studio Orientation Video](https://github.com/syntropy-ai/syntropy-studio-website/blob/master/images/orientation-video.jpg?raw=true)](https://www.youtube.com/watch?v=-T766FrQsTg)
+
 ## How it works
 
 ### Blocks, Programs and WorkSpaces
